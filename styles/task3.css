@@ -1,0 +1,37 @@
+/* universal selector */
+* {
+    margin: 0;
+    padding: 30px;
+    /* background-image: url(../image/bg_image.jpeg); */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+/* id selector */
+
+
+#main-id {
+    text-align: start;
+    background-image: linear-gradient(180deg, rgb(31, 1, 27), rgb(58, 19, 53));
+    color: whitesmoke;
+}
+
+
+ /* tag selector */
+h2 {
+    font-size: 36px;
+    font-style: oblique;
+    color: rgb(66, 8, 121);
+}
+h3, h4 {
+    color: rgb(56, 8, 100);
+}
+
+/* class selector */
+.code1 {
+    color: brown; 
+}
+.id1, .id2 {
+    background-color: rgb(153, 112, 156);
+
+}
